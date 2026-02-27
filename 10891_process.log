@@ -1,0 +1,9 @@
+[2026-02-27 01:45:10] [START] 开始处理项目
+[2026-02-27 01:45:18] [INFO] 项目分析结果:
+  - 项目类型: Node.js MCP服务端项目
+  - 使用MCP SDK: @modelcontextprotocol/sdk
+  - 支持协议: stdio
+  - 启动入口: build/index.js
+  - 提供工具: qrcode (生成二维码)
+[2026-02-27 01:45:18] [SUCCESS] 代码阅读完成，确认为Node.js MCP服务端项目
+[2026-02-27 01:46:44] [SUCCESS] 本地测试通过，检测到1个工具: qrcode

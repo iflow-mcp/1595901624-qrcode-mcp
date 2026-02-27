@@ -1,3 +1,5 @@
+#!/usr/bin/env node
+
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import {
   CallToolRequestSchema,
@@ -19,7 +21,7 @@ interface FetchResponse {
 // Create an MCP server
 const server = new McpServer({
   name: "qrcode-mcp",
-  version: "1.0.0",
+  "version": "1.0.0",
 });
 
 /**
